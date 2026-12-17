@@ -171,14 +171,11 @@ if weak not in password or strong_password in password :
                             for r in range(1 , 5 , 1) :
                                 print("PLEASE WAIT YOUR PASSWORD IS CHECKING ...")
                             print("YOUR PASSWORD IS CORRECT :")
-                            print("THIS IS YOUR PASSWORD KEY FOR DECRYPTING YOUR PASSWORD :" , key)
-                            enter_again = input("ENTER YOUR PASSWORD KEY :")
-                            if enter_again == str(key):
-                                print("YOUR PASSWORD IS DECRYPTED :")
-                                print("YOUR PASSWORD PROTECTED  LAYER :" , lock.decrypt(message).decode())
-                                if secrets.compare_digest(lock.decrypt(message).decode() , lock.decrypt(message).decode()) and shuffle == shuffle :
-                                    print("THIS IS YOUR PASWORD :" , password)
-                                    break
+                            print("YOUR PASSWORD IS DECRYPTED :")
+                            print("YOUR PASSWORD PROTECTED  LAYER :" , lock.decrypt(message).decode())
+                            if secrets.compare_digest(lock.decrypt(message).decode() , lock.decrypt(message).decode()):
+                                print("THIS IS YOUR PASWORD :" , password)
+                                break
                         else :
                             for r in range(1 , 5 , 1) :
                                 print("PLEASE WAIT YOUR PASSWORD IS CHECKING ...")
@@ -201,18 +198,11 @@ if weak not in password or strong_password in password :
                             for r in range(1 , 5 , 1) :
                                 print("PLEASE WAIT YOUR PASSWORD IS CHECKING ...")
                             print("YOUR PASSWORD IS CORRECT :")
-                            print("THIS IS YOUR PASSWORD KEY FOR DECRYPTING YOUR PASSWORD :" , key) 
-                            enter_again = input("ENTER YOUR PASSWORD KEY :")
-                            if enter_again == str(key):
-                                print("YOUR PASSWORD IS DECRYPTED :")
-                                print("THIS IS THE PASSWORD PROTECTED  LAYER  :" , lock.decrypt(message).decode())
-                                if secrets.compare_digest(lock.decrypt(message).decode() , lock.decrypt(message).decode()) :
-                                    print("AND THIS IS YOUR PASSWORD :" , password)
-                                    break
-                                    
-                            elif enter_again != str(key) :
-                                print("YOUR PASSWORD KEY IS INCORRECT :")
-                                print("PLEASE ENTER YOUR PASSWORD KEY AGAIN :")
+                            print("YOUR PASSWORD IS DECRYPTED :")
+                            print("THIS IS THE PASSWORD PROTECTED  LAYER  :" , lock.decrypt(message).decode())
+                            if secrets.compare_digest(lock.decrypt(message).decode() , lock.decrypt(message).decode()) :
+                                print("AND THIS IS YOUR PASSWORD :" , password)
+                                break
                         else :
                             for r in range(1 , 5 , 1) :
                                 print("PLEASE WAIT YOUR PASSWORD IS CHECKING ...")
@@ -248,17 +238,11 @@ if weak not in password or strong_password in password :
                             for r in range(1 , 5 , 1) :
                                 print("PLEASE WAIT YOUR PASSWORD IS CHECKING ...")
                             print("YOUR PASSWORD IS CORRECT :")
-                            print("THIS IS YOUR PASSWORD KEY FOR DECRYPTING YOUR PASSWORD :" , key) 
-                            enter_again = input("ENTER YOUR PASSWORD KEY :")
-                            if enter_again == str(key):
-                                print("YOUR PASSWORD IS DECRYPTED :")
-                                print("YOUR PASSWORD  PROTECTED LAYER :" , lock.decrypt(message).decode())
-                                if secrets.compare_digest(lock.decrypt(message).decode() , lock.decrypt(message).decode()) and n is n :
-                                    print("THIS IS YOUR PASSWORD :" , password)
-                                    break
-                            elif enter_again != str(key) :
-                                print("YOUR PASSWORD KEY IS INCORRECT :")
-                                print("PLEASE ENTER YOUR PASSWORD KEY AGAIN :")
+                            print("YOUR PASSWORD IS DECRYPTED :")
+                            print("YOUR PASSWORD  PROTECTED LAYER :" , lock.decrypt(message).decode())
+                            if secrets.compare_digest(lock.decrypt(message).decode() , lock.decrypt(message).decode()) and n is n :
+                                print("THIS IS YOUR PASSWORD :" , password)
+                                break
                         else :
                             for r in range(1 , 5 , 1) :
                                 print("PLEASE WAIT YOUR PASSWORD IS CHECKING ...")
@@ -282,14 +266,11 @@ if weak not in password or strong_password in password :
                             for r in range(1 , 5 , 1) :
                                 print("PLEASE WAIT YOUR PASSWORD IS CHECKING ...")
                             print("YOUR PASSWORD IS CORRECT :")
-                            print("THIS IS YOUR PASSWORD KEY FOR DECRYPTING YOUR PASSWORD :" , key) 
-                            enter_again = input("ENTER YOUR PASSWORD KEY :")
-                            if enter_again == str(key):
-                                print("YOUR PASSWORD IS DECRYPTED :")
-                                print("THIS YOUR PASSWORD PROTECTED LAYER  :" , lock.decrypt(message).decode())
-                                if secrets.compare_digest(lock.decrypt(message).decode() , lock.decrypt(message).decode())  and n is n  :
-                                    print("AND THIS IS YOUR MAIN PASSWORD :" , password)
-                                    break
+                            print("YOUR PASSWORD IS DECRYPTED :")
+                            print("THIS YOUR PASSWORD PROTECTED LAYER  :" , lock.decrypt(message).decode())
+                            if secrets.compare_digest(lock.decrypt(message).decode() , lock.decrypt(message).decode())    :
+                                print("AND THIS IS YOUR MAIN PASSWORD :" , password)
+                                break
                         else :
                             for r in range(1 , 5 , 1) :
                                 print("PLEASE WAIT YOUR PASSWORD IS CHECKING ...")
@@ -328,17 +309,12 @@ if weak not in password or strong_password in password :
                                 print("PLEASE WAIT FOR CHECKING PASSWORD...")
                             if enter_password == password :
                                 print("PASSWORD IS CORRECT ")
-                                print("THIS THE KEY FOR UNLOCK PASSWORD :" , key)
-                                enter_key = str(input("ENTER KEY FOR UNLOCK PASSWORD  :"))
-                                if enter_key == str(key) :
-                                     print("YOUR PASSWORD IS DECRYPTED :")
-                                     print("YOUR PASSWORD  PROTECTED LAYER :" , lock.decrypt(message).decode())
-                                     if secrets.compare_digest(lock.decrypt(message).decode() , lock.decrypt(message).decode()) :
-                                        print("THIS IS YOUR PASSWORD :" , password)
-                                        break
-                                elif enter_key != str(key) :
-                                    print("YOUR PASSWORD IS INCORRECT :")
-                                    print("PLEASE ENTER YOUR PASSWORD AGAIN :")
+                                print("YOUR PASSWORD IS DECRYPTED :")
+                                print("YOUR PASSWORD  PROTECTED LAYER :" , lock.decrypt(message).decode())
+                                if secrets.compare_digest(lock.decrypt(message).decode() , lock.decrypt(message).decode()) :
+                                    print("THIS IS YOUR PASSWORD :" , password)
+                                    break
+                                
                                     
                             else :
                                 if n == 3 :
@@ -356,17 +332,11 @@ if weak not in password or strong_password in password :
                                 print("PLEASE WAIT FOR CHECKING PASSWORD...")
                             if enter_password == password :
                                 print("PASSWORD IS CORRECT ")
-                                print("THIS THE KEY FOR UNLOCK PASSWORD :" , key)
-                                enter_key = str(input("ENTER YOUR KEY FOR UNLOCK PASSWORD  :"))
-                                if enter_key == str(key) :
-                                     print("YOUR PASSWORD IS DECRYPTED :")
-                                     print("THIS IS YOUR PASSWORD  PROTECTED LAYER :" , lock.decrypt(message).decode())
-                                     if secrets.compare_digest(lock.decrypt(message).decode() , lock.decrypt(message).decode()) :
-                                        print("THIS IS YOUR PASSWORD :" , password)
-                                        break
-                                elif enter_key != str(key) :
-                                    print("YOUR PASSWORD IS INCORRECT :")
-                                    print("PLEASE ENTER YOUR PASSWORD AGAIN :")
+                                print("YOUR PASSWORD IS DECRYPTED :")
+                                print("THIS IS YOUR PASSWORD  PROTECTED LAYER :" , lock.decrypt(message).decode())
+                                if secrets.compare_digest(lock.decrypt(message).decode() , lock.decrypt(message).decode()) :
+                                    print("THIS IS YOUR PASSWORD :" , password)
+                                    break
                                     
                             else :
                                 print("TRY AGAIN ")
@@ -399,17 +369,11 @@ if weak not in password or strong_password in password :
                                 for r in range(1 , 5 , 1) :
                                     print("PLEASE WAIT YOUR PASSWORD IS CHECKING ...")
                                 print("YOUR PASSWORD IS CORRECT :")
-                                print("THIS IS YOUR PASSWORD KEY FOR DECRYPTING YOUR PASSWORD :" , key) 
-                                enter_again = input("ENTER YOUR PASSWORD KEY :")
-                                if enter_again == str(key):
-                                    print("YOUR PASSWORD IS DECRYPTED :")
-                                    print("YOUR PASSWORD  PROTECTED LAYER :" , lock.decrypt(message).decode())
-                                    if secrets.compare_digest(lock.decrypt(message).decode() , lock.decrypt(message).decode()) and n is n :
-                                        print("THIS IS YOUR PASSWORD :" , password)
-                                        break
-                                elif enter_again != str(key) :
-                                    print("YOUR PASSWORD KEY IS INCORRECT :")
-                                    print("PLEASE ENTER YOUR PASSWORD KEY AGAIN :")
+                                print("YOUR PASSWORD IS DECRYPTED :")
+                                print("YOUR PASSWORD  PROTECTED LAYER :" , lock.decrypt(message).decode())
+                                if secrets.compare_digest(lock.decrypt(message).decode() , lock.decrypt(message).decode())  :
+                                    print("THIS IS YOUR PASSWORD :" , password)
+                                    break
                             else :
                                 for r in range(1 , 5 , 1) :
                                     print("PLEASE WAIT YOUR PASSWORD IS CHECKING ...")
@@ -431,14 +395,11 @@ if weak not in password or strong_password in password :
                                 for r in range(1 , 5 , 1) :
                                     print("PLEASE WAIT YOUR PASSWORD IS CHECKING ...")
                                 print("YOUR PASSWORD IS CORRECT :")
-                                print("THIS IS YOUR PASSWORD KEY FOR DECRYPTING YOUR PASSWORD :" , key) 
-                                enter_again = input("ENTER YOUR PASSWORD KEY :")
-                                if enter_again == str(key):
-                                    print("YOUR PASSWORD IS DECRYPTED :")
-                                    print("YOUR PASSWORD  PROTECTED LAYER :" , lock.decrypt(message).decode())
-                                    if secrets.compare_digest(lock.decrypt(message).decode() , lock.decrypt(message).decode()) and n is n :
-                                        print("THIS IS YOUR PASSWORD :" , password)
-                                        break
+                                print("YOUR PASSWORD IS DECRYPTED :")
+                                print("YOUR PASSWORD  PROTECTED LAYER :" , lock.decrypt(message).decode())
+                                if secrets.compare_digest(lock.decrypt(message).decode() , lock.decrypt(message).decode()) :
+                                    print("THIS IS YOUR PASSWORD :" , password)
+                                    break
                                 elif enter_again != str(key) :
                                     print("YOUR PASSWORD KEY IS INCORRECT :")
                                     print("PLEASE ENTER YOUR PASSWORD KEY AGAIN :")
@@ -476,17 +437,12 @@ if weak not in password or strong_password in password :
                         for r in range(1 , 5 , 1) :
                             print("PLEASE WAIT YOUR PASSWORD IS CHECKING ...")
                         print("YOUR PASSWORD IS CORRECT :")
-                        print("THIS IS YOUR PASSWORD KEY FOR DECRYPTING YOUR PASSWORD :" , key) 
-                        enter_again = input("ENTER YOUR PASSWORD KEY :")
-                        if enter_again == str(key):
-                            print("YOUR PASSWORD IS DECRYPTED :")
-                            print("YOUR PASSWORD PROTECTED LAYER :" , lock.decrypt(message).decode())
-                            if secrets.compare_digest(lock.decrypt(message).decode() , lock.decrypt(message).decode()) :
-                                print("THIS IS YOUR PASSWORD :" , password)
-                                break
-                        elif enter_again != str(key) :
-                            print("YOUR PASSWORD KEY IS INCORRECT :")
-                            print("PLEASE ENTER YOUR PASSWORD KEY AGAIN :")
+                        
+                        print("YOUR PASSWORD IS DECRYPTED :")
+                        print("YOUR PASSWORD PROTECTED LAYER :" , lock.decrypt(message).decode())
+                        if secrets.compare_digest(lock.decrypt(message).decode() , lock.decrypt(message).decode()) :
+                            print("THIS IS YOUR PASSWORD :" , password)
+                            break
                     else :
                         for r in range(1 , 5 , 1) :
                             print("PLEASE WAIT YOUR PASSWORD IS CHECKING ...")
@@ -509,17 +465,12 @@ if weak not in password or strong_password in password :
                         for r in range(1 , 5 , 1) :
                             print("PLEASE WAIT YOUR PASSWORD IS CHECKING ...")
                         print("YOUR PASSWORD IS CORRECT :")
-                        print("THIS IS YOUR PASSWORD KEY FOR DECRYPTING YOUR PASSWORD :" , key) 
-                        enter_again = input("ENTER YOUR PASSWORD KEY :")
-                        if enter_again == str(key):
-                            print("YOUR PASSWORD IS DECRYPTED :")
-                            print("THIS YOUR PASSWORD PROTECTED LAYER  :" , lock.decrypt(message).decode())
-                            if secrets.compare_digest(lock.decrypt(message).decode() , lock.decrypt(message).decode())  and str(key) == str(key) :
-                                print("THIS IS YOUR PASSWORD :" , password)
-                                break
-                        elif enter_again != str(key) :
-                            print("YOUR PASSWORD KEY IS INCORRECT :")
-                            print("PLEASE ENTER YOUR PASSWORD KEY AGAIN :")
+                        
+                        print("YOUR PASSWORD IS DECRYPTED :")
+                        print("THIS YOUR PASSWORD PROTECTED LAYER  :" , lock.decrypt(message).decode())
+                        if secrets.compare_digest(lock.decrypt(message).decode() , lock.decrypt(message).decode())  :
+                            print("THIS IS YOUR PASSWORD :" , password)
+                            break
                     else :
                         for r in range(1 , 5 , 1) :
                             print("PLEASE WAIT YOUR PASSWORD IS CHECKING ...")
@@ -567,17 +518,11 @@ if weak not in password or strong_password in password :
                             enter = input("ENTER YOUR PASSWORD FOR CHECK AND TESTING  :")
                             if enter == password :
                                 print("YOUR PASSWORD IS CORRECT :")
-                                print("THIS IS YOUR PASSWORD KEY FOR UNLOCK THE MAIN PASSWORD :" , key)
-                                enter_back = str(input("ENTER YOUR PASSOWRD KEY :"))
-                                if enter_back == str(key):
-                                    print("YOUR PASSWORD IS DECRYPTED :")
-                                    print("THIS YOUR PASSWORD PROTECTED LAYER  :" , lock.decrypt(message).decode())
-                                    if secrets.compare_digest(lock.decrypt(message).decode() , lock.decrypt(message).decode())  and str(key) == str(key) :
-                                        print("THIS IS YOUR PASSWORD :" , password)
-                                        break
-                                elif enter_back != str(key) :
-                                    print("YOUR PASSWORD KEY IS INCORRECT :")
-                                    print("PLEASE ENTER YOUR PASSWORD KEY AGAIN :")
+                                print("YOUR PASSWORD IS DECRYPTED :")
+                                print("THIS YOUR PASSWORD PROTECTED LAYER  :" , lock.decrypt(message).decode())
+                                if secrets.compare_digest(lock.decrypt(message).decode() , lock.decrypt(message).decode())   :
+                                    print("THIS IS YOUR PASSWORD :" , password)
+                                    break
                             else :
                                 print("YOU ENTER INCORRECT PASSWORD :")
                                 print("PLEASE TRY AGAIN.")
@@ -595,17 +540,9 @@ if weak not in password or strong_password in password :
                             enter = input("ENTER YOUR PASSWORD FOR CHECK AND TESTING  :")
                             if enter == password :
                                 print("YOUR PASSWORD IS CORRECT :")
-                                print("THIS IS YOUR PASSWORD KEY FOR UNLOCK THE MAIN PASSWORD :" , key)
-                                enter_back = str(input("ENTER YOUR PASSWORD KEY :"))
-                                if enter_back == str(key):
-                                    print("YOUR PASSWORD IS DECRYPTED :")
-                                    print("THIS YOUR PASSWORD PROTECTED LAYER  :" , lock.decrypt(message).decode())
-                                    if secrets.compare_digest(lock.decrypt(message).decode() , lock.decrypt(message).decode())  and str(key) == str(key) :
-                                        print("THIS IS YOUR PASSWORD :" , password)
-                                        break
-                                elif enter_back != str(key) :
-                                    print("YOUR PASSWORD KEY IS INCORRECT :")
-                                    print("PLEASE ENTER YOUR PASSWORD KEY AGAIN :")
+                                if secrets.compare_digest(lock.decrypt(message).decode() , lock.decrypt(message).decode())  :
+                                    print("THIS IS YOUR PASSWORD :" , password)
+                                    break
                             else :
                                 print("YOU ENTER INCORRECT PASSWORD :")
                                 print("PLEASE TRY AGAIN.")
@@ -634,17 +571,13 @@ if weak not in password or strong_password in password :
                                 enter = input("ENTER YOUR PASSWORD FOR CHECK AND TESTING  :")
                                 if enter == password :
                                     print("YOUR PASSWORD IS CORRECT :")
-                                    print("THIS IS YOUR PASSWORD KEY FOR UNLOCK THE MAIN PASSWORD :" , key)
-                                    enter_back = str(input("ENTER YOUR PASSWORD KEY :"))
-                                    if enter_back == str(key) : 
-                                        print("YOUR PASSWORD IS DECRYPTED :")
-                                        print("THIS YOUR PASSWORD PROTECTED LAYER  :" , lock.decrypt(message).decode())
-                                        if secrets.compare_digest(lock.decrypt(message).decode() , lock.decrypt(message).decode())  and str(key) == str(key) :
-                                            print("THIS IS YOUR PASSWORD :" , password)
-                                            break
-                                    elif enter_back != str(key) :
-                                        print("YOUR PASSWORD KEY IS INCORRECT :")
-                                        print("PLEASE ENTER YOUR PASSWORD KEY AGAIN :")
+                    
+                                    print("YOUR PASSWORD IS DECRYPTED :")
+                                    print("THIS YOUR PASSWORD PROTECTED LAYER  :" , lock.decrypt(message).decode())
+                                    if secrets.compare_digest(lock.decrypt(message).decode() , lock.decrypt(message).decode())  and str(key) == str(key) :
+                                        print("THIS IS YOUR PASSWORD :" , password)
+                                        break
+                                    
                                 else :
                                     print("YOU ENTER INCORRECT PASSWORD :")
                                     print("PLEASE TRY AGAIN.")
@@ -659,17 +592,11 @@ if weak not in password or strong_password in password :
                                 enter = input("ENTER YOUR PASSWORD FOR CHECK AND TESTING  :")
                                 if enter == password :
                                     print("YOUR PASSWORD IS CORRECT :")
-                                    print("THIS IS YOUR PASSWORD KEY FOR UNLOCK THE MAIN PASSWORD :" , key)
-                                    enter_back = str(input("ENTER YOUR PASSWORD KEY :"))
-                                    if enter_back == str(key) : 
-                                        print("YOUR PASSWORD IS DECRYPTED :")
-                                        print("THIS YOUR PASSWORD PROTECTED LAYER  :" , lock.decrypt(message).decode())
-                                        if secrets.compare_digest(lock.decrypt(message).decode() , lock.decrypt(message).decode())  and str(key) == str(key) :
-                                            print("THIS IS YOUR PASSWORD :" , password)
-                                            break
-                                    elif enter_back != str(key) :
-                                        print("YOUR PASSWORD KEY IS INCORRECT :")
-                                        print("PLEASE ENTER YOUR PASSWORD KEY AGAIN :")
+                                    print("YOUR PASSWORD IS DECRYPTED :")
+                                    print("THIS YOUR PASSWORD PROTECTED LAYER  :" , lock.decrypt(message).decode())
+                                    if secrets.compare_digest(lock.decrypt(message).decode() , lock.decrypt(message).decode())  and str(key) == str(key) :
+                                        print("THIS IS YOUR PASSWORD :" , password)
+                                        break
                                 else :
                                     print("YOU ENTER INCORRECT PASSWORD :")
                                     print("PLEASE TRY AGAIN.")
@@ -785,17 +712,12 @@ if weak not in password or strong_password in password :
                                 print("PLEASE WAIT YOUR PASSWORD IS CHECKING ...")
                             if enter == password :
                                 print("YOUR PASSWORD IS CORRECT :")
-                                print("THIS IS YOUR PASSWORD KEY FOR DECRYPTING YOUR PASSWORD :" , key) 
-                                enter_again = input("ENTER YOUR PASSWORD KEY :")
-                                if enter_again == str(key) :
-                                    print("YOUR PASSWORD IS DECRYPTED :")
-                                    print("THIS IS THE PASSWORD PROTECTED  LAYER  :" , lock.decrypt(message).decode())
-                                    if secrets.compare_digest(lock.decrypt(message).decode() , lock.decrypt(message).decode()) :
-                                        print("AND THIS IS YOUR PASSWORD :" , password)
-                                        break
-                                elif enter_again != str(key) :
-                                    print("YOUR PASSWORD KEY IS INCORRECT :")
-                                    print("PLEASE ENTER YOUR PASSWORD KEY AGAIN :")
+                            
+                                print("YOUR PASSWORD IS DECRYPTED :")
+                                print("THIS IS THE PASSWORD PROTECTED  LAYER  :" , lock.decrypt(message).decode())
+                                if secrets.compare_digest(lock.decrypt(message).decode() , lock.decrypt(message).decode()) :
+                                    print("AND THIS IS YOUR PASSWORD :" , password)
+                                    break
                             else :
                                 print("YOUR PASSWORD IS INCORRECT :")
                                 print("PLEASE ENTER YOUR PASSWORD AGAIN :")
@@ -814,17 +736,12 @@ if weak not in password or strong_password in password :
                                 print("PLEASE WAIT YOUR PASSWORD IS CHECKING ...")
                                 if enter == password :
                                     print("YOUR PASSWORD IS CORRECT :")
-                                    print("THIS IS YOUR PASSWORD KEY FOR DECRYPTING YOUR PASSWORD :" , key) 
-                                    enter_again = input("ENTER YOUR PASSWORD KEY :")
-                                    if enter_again == str(key) :
-                                        print("YOUR PASSWORD IS DECRYPTED :")
-                                        print("THIS IS THE PASSWORD PROTECTED  LAYER  :" , lock.decrypt(message).decode())
-                                        if secrets.compare_digest(lock.decrypt(message).decode() , lock.decrypt(message).decode()) :
-                                            print("AND THIS IS YOUR PASSWORD :" , password)
-                                            break
-                                    elif enter_again != str(key) :
-                                        print("YOUR PASSWORD KEY IS INCORRECT :")
-                                        print("PLEASE ENTER YOUR PASSWORD KEY AGAIN :")
+                                    print("YOUR PASSWORD IS DECRYPTED :")
+                                    print("THIS IS THE PASSWORD PROTECTED  LAYER  :" , lock.decrypt(message).decode())
+                                    if secrets.compare_digest(lock.decrypt(message).decode() , lock.decrypt(message).decode()) :
+                                        print("AND THIS IS YOUR PASSWORD :" , password)
+                                        break
+    
                                 else :
                                     print("YOUR PASSWORD IS INCORRECT :")
                                     print("PLEASE ENTER YOUR PASSWORD AGAIN :")
@@ -857,17 +774,12 @@ if weak not in password or strong_password in password :
                                 print("PLEASE WAIT YOUR PASSWORD IS CHECKING ...")
                             if enter == password :
                                 print("YOUR PASSWORD IS CORRECT :")
-                                print("THIS IS YOUR PASSWORD KEY FOR DECRYPTING YOUR PASSWORD :" , key) 
-                                enter_again = input("ENTER YOUR PASSWORD KEY :")
-                                if enter_again == str(key) :
-                                    print("YOUR PASSWORD IS DECRYPTED :")
-                                    print("THIS IS THE PASSWORD PROTECTED  LAYER  :" , lock.decrypt(message).decode())
-                                    if secrets.compare_digest(lock.decrypt(message).decode() , lock.decrypt(message).decode()) :
-                                        print("AND THIS IS YOUR PASSWORD :" , password)
-                                        break
-                                elif enter_again != str(key) :
-                                    print("YOUR PASSWORD KEY IS INCORRECT :")
-                                    print("PLEASE ENTER YOUR PASSWORD KEY AGAIN :")
+                
+                                print("YOUR PASSWORD IS DECRYPTED :")
+                                print("THIS IS THE PASSWORD PROTECTED  LAYER  :" , lock.decrypt(message).decode())
+                                if secrets.compare_digest(lock.decrypt(message).decode() , lock.decrypt(message).decode()) :
+                                    print("AND THIS IS YOUR PASSWORD :" , password)
+                                    break
                             else :
                                 print("YOUR PASSWORD IS INCORRECT :")
                                 print("PLEASE ENTER YOUR PASSWORD AGAIN :")
@@ -886,17 +798,11 @@ if weak not in password or strong_password in password :
                                 print("PLEASE WAIT YOUR PASSWORD IS CHECKING ...")
                             if enter == password :
                                 print("YOUR PASSWORD IS CORRECT :")
-                                print("THIS IS YOUR PASSWORD KEY FOR DECRYPTING YOUR PASSWORD :" , key) 
-                                enter_again = input("ENTER YOUR PASSWORD KEY :")
-                                if enter_again == str(key) :
-                                    print("YOUR PASSWORD IS DECRYPTED :")
-                                    print("THIS IS THE PASSWORD PROTECTED  LAYER  :" , lock.decrypt(message).decode())
-                                    if secrets.compare_digest(lock.decrypt(message).decode() , lock.decrypt(message).decode()) :
-                                        print("AND THIS IS YOUR PASSWORD :" , password)
-                                        break
-                                elif enter_again != str(key) :
-                                    print("YOUR PASSWORD KEY IS INCORRECT :")
-                                    print("PLEASE ENTER YOUR PASSWORD KEY AGAIN :")
+                                print("YOUR PASSWORD IS DECRYPTED :")
+                                print("THIS IS THE PASSWORD PROTECTED  LAYER  :" , lock.decrypt(message).decode())
+                                if secrets.compare_digest(lock.decrypt(message).decode() , lock.decrypt(message).decode()) :
+                                    print("AND THIS IS YOUR PASSWORD :" , password)
+                                    break
                             else :
                                 print("YOUR PASSWORD IS INCORRECT :")
                                 print("PLEASE ENTER YOUR PASSWORD AGAIN :")
@@ -930,17 +836,11 @@ if weak not in password or strong_password in password :
                             print("PLEASE WAIT YOUR PASSWORD IS CHECKING ...")
                         if enter == password :
                             print("YOUR PASSWORD IS CORRECT :")
-                            print("THIS IS YOUR PASSWORD KEY FOR DECRYPTING YOUR PASSWORD :" , key) 
-                            enter_again = input("ENTER YOUR PASSWORD KEY :")
-                            if enter_again == str(key) :
-                                print("YOUR PASSWORD IS DECRYPTED :")
-                                print("THIS IS THE PASSWORD PROTECTED  LAYER  :" , lock.decrypt(message).decode())
-                                if secrets.compare_digest(lock.decrypt(message).decode() , lock.decrypt(message).decode()) :
-                                    print("AND THIS IS YOUR PASSWORD :" , password)
-                                    break
-                            elif enter_again != str(key) :
-                                print("YOUR PASSWORD KEY IS INCORRECT :")
-                                print("PLEASE ENTER YOUR PASSWORD KEY AGAIN :")
+                            print("YOUR PASSWORD IS DECRYPTED :")
+                            print("THIS IS THE PASSWORD PROTECTED  LAYER  :" , lock.decrypt(message).decode())
+                            if secrets.compare_digest(lock.decrypt(message).decode() , lock.decrypt(message).decode()) :
+                                print("AND THIS IS YOUR PASSWORD :" , password)
+                                break
                         else :
                             print("YOUR PASSWORD IS INCORRECT :")
                             print("PLEASE ENTER YOUR PASSWORD AGAIN :")
@@ -959,17 +859,11 @@ if weak not in password or strong_password in password :
                             print("PLEASE WAIT YOUR PASSWORD IS CHECKING ...")
                         if enter == password :
                             print("YOUR PASSWORD IS CORRECT :")
-                            print("THIS IS YOUR PASSWORD KEY FOR DECRYPTING YOUR PASSWORD :" , key) 
-                            enter_again = input("ENTER YOUR PASSWORD KEY :")
-                            if enter_again == str(key) :
-                                print("YOUR PASSWORD IS DECRYPTED :")
-                                print("THIS IS THE PASSWORD PROTECTED  LAYER  :" , lock.decrypt(message).decode())
-                                if secrets.compare_digest(lock.decrypt(message).decode() , lock.decrypt(message).decode()) :
-                                    print("AND THIS IS YOUR PASSWORD :" , password)
-                                    break
-                            elif enter_again != str(key) :
-                                print("YOUR PASSWORD KEY IS INCORRECT :")
-                                print("PLEASE ENTER YOUR PASSWORD KEY AGAIN :")
+                            print("YOUR PASSWORD IS DECRYPTED :")
+                            print("THIS IS THE PASSWORD PROTECTED  LAYER  :" , lock.decrypt(message).decode())
+                            if secrets.compare_digest(lock.decrypt(message).decode() , lock.decrypt(message).decode()) :
+                                print("AND THIS IS YOUR PASSWORD :" , password)
+                                break
                         else :
                             print("YOUR PASSWORD IS INCORRECT :")
                             print("PLEASE ENTER YOUR PASSWORD AGAIN :")
@@ -1010,4 +904,4 @@ if weak not in password or strong_password in password :
 
 elif weak in password :
     print("SORRY YOUR PASSWORD IS WEAK :")
-    print("PLEASE CHANGE YOUR PASSWORD :") 
+    print("PLEASE CHANGE YOUR PASSWORD :")
