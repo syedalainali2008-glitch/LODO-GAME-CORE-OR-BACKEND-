@@ -128,7 +128,7 @@ for char in password :
     else :
         special_count += 1
 
-if weak not in password or strong_password in password :
+if weak not in password :
     print(f"YOUR PASSWORD HAVE \n {number_count} NUMBERS AND \n {upper_count} UPPERCASE LETTER  AND YOUR PASSOWRD HAVE \n {lower_count} LOWERCASE LETTER \n AND {special_count} SPECIAL CHARACTERS :") 
     print("WE HAVE A LAYER OF SECURITY FOR YOUR PASSWORD :")
     print("WE HAVE TOTAL THREE LAYERS OF SECURITY FOR YOUR PASSWORD :")
