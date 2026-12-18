@@ -35,6 +35,10 @@ st.markdown("""
 st.title("🔐 My Live Project")
 st.caption("Multi-Protocol Password Security & Encryption System")
 st.divider()
+if st.button("🔄 Reset / Start Again"):
+    st.session_state.clear()
+    st.rerun()
+
 
 # 2. Auto-Debugged Print System
 def web_print(*args, **kwargs):
